@@ -15,11 +15,11 @@ app.listen(PORT, () => console.log(`run on ${PORT}`));
 console.error("Name=>", process.env.NAME);
 
 app.get("/me/:name", (req, res) => {
-  console.error("Name=>", req.params.name);
-  res.json({ msg: `hello from server,  my name is ${req.params.name}` });
+	console.error("Name=>", req.params.name);
+	res.json({ msg: `Hello from server,  this is ${req.params.name}` });
 });
 
 app.get("/welcome", (req, res) => {
-  console.error("Welcome=>", process.env.NAME);
-  res.send(`Welcome ${process.env.NAME}`);
+	console.error("Welcome=>", process.env.NAME);
+	res.send(`Welcome ${process.env.NAME}`);
 });
